@@ -19,7 +19,7 @@ An end-to-end data analytics project examining customer purchasing patterns, rev
 
 ## Repository Structure
 * `cleandata.ipynb` / `.py` – Python data preparation and SQL Server ingestion script
-* `customer_behavior_queries.sql` – T-SQL queries used for exploratory and marketing analysis
+* `customer_analysis _questions.sql` – T-SQL queries used for exploratory and marketing analysis
 * `customer_behavior_dashboard.pbix` – Power BI Desktop report file
 
 ## Dashboard Preview
